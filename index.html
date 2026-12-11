@@ -7,11 +7,21 @@
 <!DOCTYPE html>             <!-- Declares this document as an HTML5 document -->
 <html lang="en">           <!-- Begins the HTML document and specifies English as the language -->
 <head>                     <!-- Starts the head section containing page information -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta charset="utf-8">   <!-- Sets the character encoding to UTF-8 -->
   <!-- Include the CesiumJS JavaScript and CSS files -->
   <script src="https://cesium.com/downloads/cesiumjs/releases/1.147/Build/Cesium/Cesium.js"></script>
   <link href="https://cesium.com/downloads/cesiumjs/releases/1.147/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
 
+  <style>
+      html, body, #cesiumContainer {
+          width: 100%;
+          height: 100%;
+          margin: 0;
+          padding: 0;
+          overflow: hidden;
+      }
+  </style>
 </head>
 <body>
   <div id="cesiumContainer"></div>
